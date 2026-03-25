@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card">
+
+<h2>Doctors</h2>
+
+<table border="1" cellpadding="10">
+
+<tr>
+<th>Name</th>
+<th>Department</th>
+<th>Experience</th>
+<th>Mobile</th>
+</tr>
+
+{% for d in doctors %}
+<tr>
+<td>{{d.user.first_name}}</td>
+<td>{{d.department}}</td>
+<td>{{d.experience}}</td>
+<td>{{d.mobile}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</div>
+
+{% endblock %}

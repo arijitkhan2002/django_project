@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card">
+
+<h3>Doctor Register</h3>
+
+<form method="POST">
+{% csrf_token %}
+
+<input name="first" placeholder="first name">
+<input name="last" placeholder="last name">
+<input name="username" placeholder="username">
+<input name="password" placeholder="password">
+
+<input name="department" placeholder="department">
+<input name="experience" placeholder="experience">
+<input name="mobile" placeholder="mobile">
+
+<br><br>
+
+<button class="btn">Register</button>
+
+</form>
+
+</div>
+
+{% endblock %}
